@@ -85,7 +85,7 @@ log.add_output = "protocol_piece_events", "ci"'
 
 rdo_stage_append_rc \
   $(printf -- " --node %s" "${test_clients[@]}") \
-  'schedule2 = update_choke_queue_balance,1,1,((choke_group.all.down.update_balance))'
+  'schedule = update_choke_queue_balance,1,1,((choke_group.all.down.update_balance))'
 
 # Prioritize only one torrent:
 rdo_stage_append_rc \

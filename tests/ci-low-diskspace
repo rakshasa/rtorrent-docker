@@ -69,13 +69,13 @@ rdo_stage_rtorrent "${default_client_args[@]}" \
 
 rdo_stage_append_rc \
   --node "rt-df-unlimited-low-diskspace-none" \
-  "schedule_remove2 = low_diskspace"
+  "schedule_remove = low_diskspace"
 rdo_stage_append_rc \
   --node "rt-df-unlimited-low-diskspace-500k" \
-  "schedule2 = low_diskspace,1,1,((close_low_diskspace,500K))"
+  "schedule = low_diskspace,1,1,((close_low_diskspace,500K))"
 rdo_stage_append_rc \
   --node "rt-df-unlimited-low-diskspace-1500k" \
-  "schedule2 = low_diskspace,1,1,((close_low_diskspace,1500K))"
+  "schedule = low_diskspace,1,1,((close_low_diskspace,1500K))"
 
 
 #
@@ -102,13 +102,13 @@ rdo_stage_rtorrent "${default_client_args[@]}" \
 
 rdo_stage_append_rc \
   --node "rt-df-2mb-low-diskspace-none" \
-  "schedule_remove2 = low_diskspace"
+  "schedule_remove = low_diskspace"
 rdo_stage_append_rc \
   --node "rt-df-2mb-low-diskspace-500k" \
-  "schedule2 = low_diskspace,1,1,((close_low_diskspace,500K))"
+  "schedule = low_diskspace,1,1,((close_low_diskspace,500K))"
 rdo_stage_append_rc \
   --node "rt-df-2mb-low-diskspace-1500k" \
-  "schedule2 = low_diskspace,1,1,((close_low_diskspace,1500K))"
+  "schedule = low_diskspace,1,1,((close_low_diskspace,1500K))"
 
 
 # Add multiple torrents.

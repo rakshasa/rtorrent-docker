@@ -104,6 +104,8 @@ rdo_torrent_node \
   $(printf -- " --leecher %s" "${test_clients[@]}") \
   "torrent-global"
 
+#### TODO: We get IPv4in6 incoming that makes this test fail.
+
 rdo_stage_deploy
 rdo_torrent_wait --print --wait-all \
                  \
