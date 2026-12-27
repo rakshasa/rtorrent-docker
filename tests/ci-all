@@ -49,6 +49,11 @@ print_progress
 
 rdo_stage_clean
 
+print_progress
+print_progress "  rtorrent: $(cd data/rtorrent   && git branch --show-current)"
+print_progress "libtorrent: $(cd data/libtorrent && git branch --show-current)"
+print_progress
+
 if (( ${#FAILED_TESTS[@]} != 0 )); then
   return 1
 fi
